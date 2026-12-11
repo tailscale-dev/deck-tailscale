@@ -58,6 +58,10 @@ recommended to tweak those files directly. The configuration file at
 1. `cd ~/deck-tailscale`
 2. Run `sudo bash uninstall.sh`
 
+This logs the Deck out of your tailnet and deletes its Tailscale keys and state, so a
+later reinstall starts fresh. If the logout fails, remove the device from the
+[Machines page](https://login.tailscale.com/admin/machines) of the admin console.
+
 ## Common issues
 
 ### Broken config file
